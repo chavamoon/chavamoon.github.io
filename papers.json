@@ -1,75 +1,54 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-08",
   "topics": [
     {
       "name": "Agent architectures",
       "query": "(cat:cs.MA OR cat:cs.AI) AND (abs:\"LLM agents\" OR abs:\"agent architecture\" OR abs:\"agentic\")",
       "papers": [
         {
-          "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+          "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
           "authors": [
-            "Zhi Cao",
-            "Zesen Zhao",
-            "Zixuan Lu",
-            "Yining Hong",
-            "Peihao Li",
-            "Yin Yang",
-            "Zhuoqing Mao",
-            "Chenfanfu Jiang",
-            "Li Fei-Fei",
-            "Jiajun Wu",
-            "Huang Huang"
+            "Mohammad Abdur Rafi Farhab"
           ],
-          "published": "2026-11-29",
-          "id": "2611.39251v1",
-          "url": "https://arxiv.org/abs/2611.39251v1"
+          "published": "2026-12-05",
+          "id": "2612.08648v1",
+          "url": "https://arxiv.org/abs/2612.08648v1"
         },
         {
-          "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+          "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
           "authors": [
-            "Yash Maheshwari",
-            "Kaustubh D. Dhole",
-            "Suhana Bedi",
-            "Nigam H. Shah"
+            "Junjue Liao",
+            "Jiuming Liu",
+            "Myron Mo",
+            "Yuhu Guo",
+            "Lu Chen",
+            "Alejandro Sztrajman",
+            "Fangcheng Zhong"
           ],
-          "published": "2026-11-29",
-          "id": "2611.39246v1",
-          "url": "https://arxiv.org/abs/2611.39246v1"
+          "published": "2026-12-05",
+          "id": "2612.08637v1",
+          "url": "https://arxiv.org/abs/2612.08637v1"
         },
         {
-          "title": "BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning",
+          "title": "ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations",
           "authors": [
-            "Jiangwen Dong",
-            "Hao Lan",
-            "Wanyu Lin"
+            "Yuxin Lin",
+            "Ziyun Zhang",
+            "Eldin Wee Chuan Lim",
+            "Xinghao Ding"
           ],
-          "published": "2026-11-29",
-          "id": "2611.39242v1",
-          "url": "https://arxiv.org/abs/2611.39242v1"
+          "published": "2026-12-05",
+          "id": "2612.08634v1",
+          "url": "https://arxiv.org/abs/2612.08634v1"
         },
         {
-          "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+          "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
           "authors": [
-            "Junli Ren",
-            "Kaixiang Yao",
-            "Junfeng Long",
-            "Tao Huang",
-            "Huayi Wang",
-            "Yuxiao Chen",
-            "Wenhao Ding",
-            "Yan Wang",
-            "Wenjie Luo",
-            "Boris Ivanovic",
-            "Ping Luo",
-            "Masayoshi Tomizuka",
-            "Pieter Abbeel",
-            "Marco Pavone",
-            "Yuxin Chen",
-            "Ran Tian"
+            "Sai Hari Krishnan Gopikrishnan"
           ],
-          "published": "2026-11-29",
-          "id": "2611.39194v1",
-          "url": "https://arxiv.org/abs/2611.39194v1"
+          "published": "2026-12-05",
+          "id": "2612.08633v1",
+          "url": "https://arxiv.org/abs/2612.08633v1"
         }
       ]
     },
@@ -78,51 +57,83 @@
       "query": "(cat:cs.AI OR cat:cs.CL) AND (abs:\"tool use\" OR abs:\"tool calling\" OR abs:\"model context protocol\")",
       "papers": [
         {
-          "title": "Suzuri: A Local-First, AI-Native Research Development Environment",
+          "title": "Mega-Prompt: Declarative Context Assembly",
           "authors": [
-            "Harry Jiannan Wang"
+            "Max Amiri",
+            "David Eyers"
           ],
-          "published": "2026-11-28",
-          "id": "2611.39125v1",
-          "url": "https://arxiv.org/abs/2611.39125v1"
+          "published": "2026-12-05",
+          "id": "2612.08599v1",
+          "url": "https://arxiv.org/abs/2612.08599v1"
         },
         {
-          "title": "Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation",
+          "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
           "authors": [
-            "Mina Taraghi",
-            "Mohammad Mehdi Morovati",
-            "Foutse Khomh"
+            "Jiawei Sun",
+            "Ruijie Ye",
+            "Zhennan Pang",
+            "Yihao Song",
+            "Zijun Chen",
+            "Chaoyang Ouyang",
+            "Siru Chen",
+            "Xianting Huang",
+            "Xiyu Wang",
+            "Yuling Xiong",
+            "Jiahe Yu",
+            "Kaihui Wu",
+            "Chao Zhou",
+            "Junwei Pan",
+            "Chengguo Yin",
+            "Haijie Gu",
+            "Irwin King",
+            "Shaohua Liu",
+            "Shudong Huang",
+            "Qingsong Luo",
+            "Shaoxin Liu",
+            "Changyuan Cui",
+            "Hanbin Wang",
+            "Zhigang Jiang",
+            "Xi Chen",
+            "Lingling Li",
+            "Xing Zhou",
+            "Liang Fang",
+            "Yilong Sun",
+            "Liwen Xiao",
+            "Ze'en Xu",
+            "Zhenzhen Chai",
+            "Henghuan Wang",
+            "Shijie Quan",
+            "Bo Fu",
+            "Zhangbin Zhu",
+            "Lei Xiao",
+            "Qin Xie",
+            "Anduin Jiang"
           ],
-          "published": "2026-11-28",
-          "id": "2611.39113v1",
-          "url": "https://arxiv.org/abs/2611.39113v1"
+          "published": "2026-12-05",
+          "id": "2612.08441v1",
+          "url": "https://arxiv.org/abs/2612.08441v1"
         },
         {
-          "title": "TAP: Learning to Execute Real-World Tasks Safely through Tail-Aware Post-training",
+          "title": "Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning",
           "authors": [
-            "Bowen Dong",
-            "Zeru Shi",
-            "Qifan Wang",
-            "Ruixiang Tang"
+            "Yiteng Mao",
+            "Wendi Li",
+            "Sharon Li"
           ],
-          "published": "2026-11-28",
-          "id": "2611.39004v1",
-          "url": "https://arxiv.org/abs/2611.39004v1"
+          "published": "2026-12-04",
+          "id": "2612.08430v1",
+          "url": "https://arxiv.org/abs/2612.08430v1"
         },
         {
-          "title": "What File-Level Hits Hide in Bug Localization: Paths, Functions, and Repair",
+          "title": "Off-Policy Hindsight Distillation",
           "authors": [
-            "Libin Chen",
-            "Quanyou Lao",
-            "Luyao Wang",
-            "Hongfu Liu",
-            "Jing Chen",
-            "Chuan Shi",
-            "Muhan Zhang"
+            "Sarthak Harne",
+            "Yash Pandya",
+            "Akshay Nambi"
           ],
-          "published": "2026-11-28",
-          "id": "2611.38872v1",
-          "url": "https://arxiv.org/abs/2611.38872v1"
+          "published": "2026-12-04",
+          "id": "2612.08251v1",
+          "url": "https://arxiv.org/abs/2612.08251v1"
         }
       ]
     },
@@ -131,53 +142,52 @@
       "query": "(cat:cs.CL OR cat:cs.IR) AND (abs:\"retrieval-augmented generation\" OR abs:\"RAG\")",
       "papers": [
         {
-          "title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
+          "title": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
           "authors": [
-            "Eason Lai",
-            "Xiandong Zou",
-            "Yujia Hu",
-            "Michael Sejr Schlichtkrull",
-            "Wei Gao",
-            "Rui Cao"
+            "Dun Yuan",
+            "Di Wu",
+            "Xue Liu"
           ],
-          "published": "2026-11-28",
-          "id": "2611.38590v1",
-          "url": "https://arxiv.org/abs/2611.38590v1"
+          "published": "2026-12-05",
+          "id": "2612.08561v1",
+          "url": "https://arxiv.org/abs/2612.08561v1"
         },
         {
-          "title": "Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL",
+          "title": "RAGOR-CT: Learning Where and How to Retrieve Organ-Specific Evidence via Reinforcement Learning for 3D CT Radiology Report Generation",
           "authors": [
-            "Sharath Chandra Kampili",
-            "Abhilash Rao Mesala",
-            "Ramakrishna Kommineni"
+            "Ling Chen",
+            "Ruoxi Yang",
+            "Ruinan Jin",
+            "Sifan Song",
+            "Pengfei Jin",
+            "Michael Bodell",
+            "Rehab Naeem Khalid",
+            "Quirin D. Strotzer",
+            "Dufan Wu"
           ],
-          "published": "2026-11-27",
-          "id": "2611.38297v1",
-          "url": "https://arxiv.org/abs/2611.38297v1"
+          "published": "2026-12-04",
+          "id": "2612.08414v1",
+          "url": "https://arxiv.org/abs/2612.08414v1"
         },
         {
-          "title": "A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation",
+          "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
           "authors": [
-            "Jungseob Lee",
-            "Sugyeong Eo",
-            "Chanjun Park",
-            "Hyeonseok Moon",
-            "Jaehyung Seo"
+            "Jigyansha Jeevan Rout",
+            "Amlan Anurag"
           ],
-          "published": "2026-11-27",
-          "id": "2611.37839v1",
-          "url": "https://arxiv.org/abs/2611.37839v1"
+          "published": "2026-12-04",
+          "id": "2612.07423v1",
+          "url": "https://arxiv.org/abs/2612.07423v1"
         },
         {
-          "title": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
+          "title": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
           "authors": [
-            "Selene Báez Santamaría",
-            "Patric Salvisberg",
-            "Fynn Bachmann"
+            "Holle Meding",
+            "Aurel Daugs"
           ],
-          "published": "2026-11-27",
-          "id": "2611.37484v1",
-          "url": "https://arxiv.org/abs/2611.37484v1"
+          "published": "2026-12-04",
+          "id": "2612.07324v1",
+          "url": "https://arxiv.org/abs/2612.07324v1"
         }
       ]
     },
@@ -186,56 +196,47 @@
       "query": "(cat:cs.AI OR cat:cs.CL) AND (abs:\"agent evaluation\" OR abs:\"LLM judge\" OR abs:\"guardrails\")",
       "papers": [
         {
-          "title": "Selective Reception: Tracing How Super-Commentators Read Nachmanides' Secrets with Validated Knowledge Graphs",
+          "title": "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures",
           "authors": [
-            "Hadar Miller",
-            "Eliezer Baumgarten",
-            "Oded Yisraeli",
-            "Moshe Lavee"
+            "Naveen Babu Narayanan Nair",
+            "Navanith Naveen Babu Nair"
           ],
-          "published": "2026-11-28",
-          "id": "2611.38901v1",
-          "url": "https://arxiv.org/abs/2611.38901v1"
+          "published": "2026-12-05",
+          "id": "2612.08485v1",
+          "url": "https://arxiv.org/abs/2612.08485v1"
         },
         {
-          "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+          "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
           "authors": [
-            "Duoduo Liao",
-            "Sehaj Gill",
-            "Shubham Sandeep Nirgude",
-            "Callie C. Liao"
+            "Bhavani Kalisetty",
+            "Arjun Chintapalli"
           ],
-          "published": "2026-11-27",
-          "id": "2611.38183v1",
-          "url": "https://arxiv.org/abs/2611.38183v1"
+          "published": "2026-12-05",
+          "id": "2612.08483v1",
+          "url": "https://arxiv.org/abs/2612.08483v1"
         },
         {
-          "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
+          "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
           "authors": [
-            "Liana Ermakova",
-            "Igor Kuzmin",
-            "Jaap Kamps"
+            "Sunggun Lee",
+            "Zachary Ravichandran",
+            "Hamed Hassani",
+            "George J. Pappas"
           ],
-          "published": "2026-11-27",
-          "id": "2611.37881v1",
-          "url": "https://arxiv.org/abs/2611.37881v1"
+          "published": "2026-12-04",
+          "id": "2612.08233v1",
+          "url": "https://arxiv.org/abs/2612.08233v1"
         },
         {
-          "title": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
+          "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
           "authors": [
-            "Pouya M. Ghari",
-            "Heinrich Peters",
-            "Jialu Wang",
-            "Navid Hashemi",
-            "Alireza Hashemi",
-            "Asad A. Butt",
-            "Joseph Hoover",
-            "Morteza Dehghani",
-            "James R. Rae"
+            "Will Knottenbelt",
+            "Felix Tudose",
+            "Divya Agarwal"
           ],
-          "published": "2026-11-27",
-          "id": "2611.37828v1",
-          "url": "https://arxiv.org/abs/2611.37828v1"
+          "published": "2026-12-04",
+          "id": "2612.07614v1",
+          "url": "https://arxiv.org/abs/2612.07614v1"
         }
       ]
     }
